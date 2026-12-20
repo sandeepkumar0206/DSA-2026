@@ -1,0 +1,13 @@
+class Solution {
+    public int duplicateNumbersXOR(int[] nums) {
+        int ans=0;
+        HashSet<Integer>set=new HashSet<>();
+        for(int i:nums){
+            if(set.contains(i)){
+                ans^=i;
+            }
+            set.add(i);
+        }
+        return ans;
+    }
+}
