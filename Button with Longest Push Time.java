@@ -7,8 +7,12 @@ class Solution {
             if(i!=0){
                 currTime-=events[i-1][1];
             }
-            if(max<=currTime){
+            if(max<currTime){
                 max=currTime;
+                // System.out.print(max);
+                ans=events[i][0];
+            }
+            else if(max==currTime){
                 ans=Math.min(ans,events[i][0]);
             }
         }
